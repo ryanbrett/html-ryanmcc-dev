@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/svg+xml" href="/assets/img/RM-Logo.svg" />
   <title>Case Study: Cultivation Console — Ryan McCullough</title>
-  <meta name="description" content="Case study on the Cultivation Console: Precision agriculture proof-of-concept integrating RFID tracking and drone telemetry.">
+  <meta name="description" content="Case study on the Cultivation Console: unified agricultural telemetry and Metrc RFID compliance interface.">
   <link rel="stylesheet" href="/css/main.css">
   <script defer src="/js/nav.js"></script>
 </head>
@@ -47,7 +47,7 @@
             <a href="/index.html" class="nav-link-item" data-target="about" id="nav-about">about</a>
           </li>
           <li>
-            <a href="/projects.html" class="nav-link-item is-active" data-target="projects" id="nav-projects" aria-current="page">projects</a>
+            <a href="/projects.html" class="nav-link-item is-active" data-target="projects" aria-current="page" id="nav-projects">projects</a>
           </li>
           <li>
             <a href="/archive.html" class="nav-link-item" data-target="archive" id="nav-archive">archive</a>
@@ -68,28 +68,28 @@
     
     <!-- Case Study Header -->
     <section style="margin-bottom: var(--space-xl); border-bottom: 1px solid var(--color-border); padding-bottom: var(--space-lg);">
-      <span class="meta-tag">Project Overview // Precision Agriculture & Regulatory Telemetry</span>
+      <span class="meta-tag">Case Study // Agricultural Telemetry &amp; Compliance</span>
       <h1>Cultivation Console</h1>
       <p class="lead">
-        A web-based telemetry console designed to streamline regulatory compliance, plant health monitoring, and environmental visualization for commercial agricultural operations.
+        A lightweight operational dashboard uniting environmental sensor telemetry, plant health visuals, and Metrc RFID batch validation in a single browser interface.
       </p>
       
       <!-- Specifications Header Bar -->
       <div style="display: flex; gap: var(--space-lg); flex-wrap: wrap; margin-top: var(--space-md); padding-top: var(--space-sm); border-top: 1px solid var(--color-border-subtle); font-family: var(--font-mono); font-size: var(--step--1);">
         <div>
           <span style="color: var(--color-text-dim); display: block; font-size: var(--step--2);">ROLE</span>
-          <span style="color: var(--color-text-main);">Lead Developer & System Architect</span>
+          <span style="color: var(--color-text-main);">Lead Developer &amp; UI Architect</span>
         </div>
         <div>
-          <span style="color: var(--color-text-dim); display: block; font-size: var(--step--2);">TIMELINE</span>
+          <span style="color: var(--color-text-dim); display: block; font-size: var(--step--2);">YEAR</span>
           <span style="color: var(--color-text-main);">2026</span>
         </div>
         <div>
           <span style="color: var(--color-text-dim); display: block; font-size: var(--step--2);">STACK</span>
-          <span style="color: var(--color-text-main);">Semantic HTML5, Native CSS, Telemetry APIs, Metrc RFID</span>
+          <span style="color: var(--color-text-main);">Semantic HTML5, Native CSS, Telemetry APIs, Metrc Logic</span>
         </div>
         <div>
-          <span style="color: var(--color-text-dim); display: block; font-size: var(--step--2);">LIVE APPLICATION</span>
+          <span style="color: var(--color-text-dim); display: block; font-size: var(--step--2);">LIVE APP</span>
           <a href="https://ag.ryanmcc.dev" target="_blank" rel="noopener">ag.ryanmcc.dev ↗</a>
         </div>
       </div>
@@ -98,61 +98,50 @@
     <!-- Case Study Content -->
     <div style="max-width: 68ch; margin-bottom: var(--space-2xl);">
       
-      <section id="problem" style="margin-bottom: var(--space-xl);">
-        <span class="meta-tag">01 // Problem Statement</span>
-        <h2>Fragmented Telemetry & State Tracking</h2>
+      <section id="problem" class="content-entry">
+        <span class="meta-tag">01 // Problem</span>
+        <h2>Fragmented Field &amp; Compliance Tools</h2>
         <p>
-          Commercial agricultural enterprises face exponential compliance overhead under state-mandated tracking systems such as Metrc. Farm operators and compliance officers often have to juggle separate drone imagery portals, soil sensor logs, and batch-tagging spreadsheets.
-        </p>
-        <p>
-          This fragmentation creates severe operational latency, increases manual data entry errors during audit logging, and slows down emergency remediation when environmental stress occurs.
+          Commercial growers operating under state tracking mandates (like Metrc) typically juggle disconnected sensor portals, drone imagery, and manual batch spreadsheets—creating slow responses to climate stress and high audit error rates.
         </p>
       </section>
 
-      <section id="engineering" style="margin-bottom: var(--space-xl);">
-        <span class="meta-tag">02 // Technical Architecture</span>
-        <h2>Unified Operational Interface</h2>
+      <section id="architecture" class="content-entry">
+        <span class="meta-tag">02 // Architecture</span>
+        <h2>Fast, Zero-Bloat Operational UI</h2>
         <p>
-          The Cultivation Console brings multispectral imagery, ambient climate telemetry, and RFID tag status into a single, high-contrast operational cockpit.
-        </p>
-        <p>
-          By eliminating heavy third-party UI framework dependencies and adhering to native CSS layouts, the entire console loads in under 300ms on low-bandwidth shop-floor tablets and mobile field devices.
+          The console consolidates climate telemetry, imagery, and RFID tag status into one high-contrast view. Built with semantic HTML5 and native CSS without heavy front-end frameworks, it loads in under 300ms on shop-floor tablets and low-bandwidth field devices.
         </p>
       </section>
 
-      <section id="compliance" style="margin-bottom: var(--space-xl);">
-        <span class="meta-tag">03 // Compliance & RFID Logic</span>
-        <h2>Deterministic Regulatory Enforcements</h2>
+      <section id="compliance" class="content-entry">
+        <span class="meta-tag">03 // Validation</span>
+        <h2>Pre-Export Batch Checks</h2>
         <p>
-          The console enforces automatic batch validation before any harvest or transfer manifest is exported. If an RFID tag or batch number contains missing moisture readings or unauthorized pesticide logs, the system halts generation and flags the compliance officer with unambiguous visual indicators.
+          Before any harvest or transfer manifest can be generated, the console validates each batch for required moisture readings and compliant logs—blocking export and flagging missing fields immediately.
         </p>
       </section>
 
-      <section id="outcomes" style="margin-bottom: var(--space-xl);">
-        <span class="meta-tag">04 // Impact & Deliverables</span>
-        <h2>Key Outcomes</h2>
+      <section id="outcomes" class="content-entry" style="border-bottom: none;">
+        <span class="meta-tag">04 // Key Deliverables</span>
         <ul class="capabilities-list" style="margin-top: var(--space-xs); font-size: var(--step-0);">
-          <li style="margin-bottom: var(--space-xs);"><strong>Sub-second telemetry updates:</strong> Field sensors stream real-time data directly to lightweight browser visualizers.</li>
-          <li style="margin-bottom: var(--space-xs);"><strong>Zero third-party library overhead:</strong> Semantic HTML and native CSS ensure cross-device consistency and longevity.</li>
-          <li style="margin-bottom: var(--space-xs);"><strong>Audit-ready data feeds:</strong> Single-click compliance manifest generation compliant with state regulatory frameworks.</li>
+          <li><strong>Unified Telemetry View:</strong> Real-time climate readings paired directly with batch status.</li>
+          <li><strong>Sub-300ms Load Time:</strong> Zero framework overhead for reliable field tablet use.</li>
+          <li><strong>Audit-Ready Exports:</strong> Automated validation before manifest generation.</li>
         </ul>
       </section>
 
       <div style="padding-top: var(--space-md); border-top: 1px solid var(--color-border); display: flex; gap: var(--space-md); align-items: center; flex-wrap: wrap;">
-        <a href="https://ag.ryanmcc.dev" target="_blank" rel="noopener">
-          Launch Live App (ag.ryanmcc.dev) ↗
-        </a>
+        <a href="https://ag.ryanmcc.dev" target="_blank" rel="noopener">Launch Live App (ag.ryanmcc.dev) ↗</a>
         <span style="color: var(--color-text-dim);">|</span>
-        <a href="/projects.html">
-          &larr; Back to Projects
-        </a>
+        <a href="/projects.html">&larr; Back to Projects</a>
       </div>
 
     </div>
 
   </main>
 
-  <!-- Footer -->
+  <!-- Site Footer -->
   <footer class="site-footer">
     <div class="page-container footer-grid">
       <div>
